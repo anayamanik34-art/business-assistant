@@ -12,7 +12,7 @@ An AI helper for running a small business. It answers business questions and wri
 - 🧰 **13 ready-made tools** for the jobs you do every week
 - 📚 **A library** of everything you want to keep
 - 🧑‍💼 **Tailored to your business**: set it up once with your business details
-- 🔒 **Private**: no account, no server; your data stays on your device
+- 🔒 **No Eksoch server or account:** your profile and chats are stored on this device. When you use AI, your prompt, conversation context and business details are sent directly to Anthropic with your own API key.
 - 📱 **Installable web app (PWA)**, with a demo to try first
 
 ![Ready-made tools](appsumo-media/2-tools.png)
