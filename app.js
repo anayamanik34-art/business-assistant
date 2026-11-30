@@ -698,7 +698,7 @@ function viewWelcome() {
           <li>💬 <strong>Ask anything</strong> about customers, marketing, pricing or planning</li>
           <li>🧰 <strong>13 ready-made tools</strong> for the jobs you do every week</li>
           <li>📚 <strong>A library</strong> of everything you want to keep</li>
-          <li>🔒 <strong>Private:</strong> no account, no server; your data stays on this device</li>
+          <li>🔒 <strong>Local storage:</strong> your profile and chats stay on this device. AI requests send your prompt, conversation context and business details to Anthropic.</li>
         </ul>
         <div class="row"><button class="btn" id="tryDemo" type="button">👀 Try the demo first</button>
           <a class="btn" href="#pro">⭐ ${proActive ? "Pro is unlocked" : "Have an AppSumo code?"}</a></div>
