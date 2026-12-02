@@ -24,3 +24,12 @@ JavaScript, HTML and CSS · AI language model integration · service worker · h
 ---
 
 Part of [Eksoch Analytics](https://github.com/anayamanik34-art): free, privacy-first tools for small businesses.
+
+## Screenshots
+
+- [Ask view](appsumo-media/1-ask.png)
+- [Ready-made tools](appsumo-media/2-tools.png)
+
+## Business value
+
+Reusable, business-specific drafting tools can help a small-business owner create routine communications and planning documents more consistently. AI requests use the user's own Anthropic key, as described above.
