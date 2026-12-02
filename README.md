@@ -33,3 +33,7 @@ Part of [Eksoch Analytics](https://github.com/anayamanik34-art): free, privacy-f
 ## Business value
 
 Reusable, business-specific drafting tools can help a small-business owner create routine communications and planning documents more consistently. AI requests use the user's own Anthropic key, as described above.
+
+## Use the app
+
+Open the live app above and try the demo. To use AI actions, configure your own Anthropic API key; install the PWA from a supported browser if desired.
